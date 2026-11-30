@@ -16,4 +16,4 @@ try:
             grade = 'Invalid'
         print(f"Score: {score:.1f} ({grade})")
 except ValueError:
-    print(f"Invalid input: one or more scores are not numbers.")
+    print("Invalid input: one or more scores are not numbers.")
