@@ -8,6 +8,6 @@ class Student(Person):
     def enrol_in_course(self, course_code):
         self.courses.append(course_code)
     def greet(self):
-        print("Greetings from the student " + self.get_name())
+        print("Greetings from the student " + self.name)
 student1 = Student("Alice", "123 Main St", 20, "S12345")
 student1.greet()
