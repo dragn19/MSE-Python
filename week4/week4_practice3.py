@@ -1,4 +1,4 @@
-from week5_practice2 import Person
+from week4_practice2 import Person
 
 class Student(Person):
     def __init__(self, name, address, age, student_id):
